@@ -1,0 +1,7 @@
+CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ_240=y
+CONFIG_FREERTOS_HZ=1000
+CONFIG_COMPILER_OPTIMIZATION_PERF=y
+# Log/konsol UART0'da (kartin "UART/COM" portu). Native USB portu sadece ses verisi tasir;
+# ikincil konsol kapali olmali, yoksa log satirlari ses akisina karisir.
+CONFIG_ESP_CONSOLE_UART_DEFAULT=y
+CONFIG_ESP_CONSOLE_SECONDARY_NONE=y

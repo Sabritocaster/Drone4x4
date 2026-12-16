@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+firmware/.pio/
+firmware/sdkconfig.esp32-s3-devkitc-1
+*.npz
+.DS_Store
+.vscode/
+.github/modernize/

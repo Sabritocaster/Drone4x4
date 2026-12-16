@@ -1,0 +1,7 @@
+Designator,Value,Description,Footprint,Quantity,LCSC Part #,Note
+"U1,U2,U3,U4,U5,U6,U7,U8,U9,U10,U11,U12,U13,U14,U15,U16",ICS-43434,"I2S MEMS mikrofon, alttan portlu (TDK InvenSense)",LGA-6_3.5x2.65mm,16,C5656610,SMD - dizilecek
+"C1,C2,C3,C4,C5,C6,C7,C8,C9,C10,C11,C12,C13,C14,C15,C16",100nF,MLCC 100nF 16V X7R 0402,C0402,16,C1525,SMD - dizilecek
+C17,10uF,MLCC 10uF 25V X5R 0805,C0805,1,C15850,SMD - dizilecek
+"R1,R2",47R,Direnc 47R 1% 0402 (BCLK/WS seri sonlandirma),R0402,2,C25118,SMD - dizilecek
+"R3,R4,R5,R6,R7,R8,R9,R10",100k,Direnc 100k 1% 0402 (SD pull-down),R0402,8,C25741,SMD - dizilecek
+"J1,J2",1x22 disi header 2.54mm,ESP32-S3-DevKitC-1 soketi (J2 yerine J2B: orijinal kart),PinSocket_1x22_P2.54mm,2,,"THT - elle lehimlenecek, dizgiye dahil degil"

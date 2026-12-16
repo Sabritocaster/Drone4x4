@@ -1,0 +1,10 @@
+# Bilgisayar tarafi (host/) icin
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+pyserial>=3.5
+# PCB ureteci (hardware/gen_pcb.py) icin
+shapely>=2.1
+openpyxl>=3.1
+# 3B modelleri yeniden uretmek icin (istege bagli, buyuk paket):
+#   pip install cadquery

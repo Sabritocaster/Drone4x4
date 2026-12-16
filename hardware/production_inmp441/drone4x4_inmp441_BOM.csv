@@ -1,0 +1,4 @@
+Designator,Value,Description,Quantity,Note
+"M1,M2,M3,M4,M5,M6,M7,M8,M9,M10,M11,M12,M13,M14,M15,M16",INMP441 modul,"I2S MEMS mikrofon modulu, 2x3 pin 2.54 mm, sira arasi 7.62 mm",16,"On yuz; modulle gelen erkek header ile, arkadan lehim"
+"J1,J2",1x22 disi header 2.54 mm,ESP32-S3-DevKitC-1 soketi (J2 yerine J2B: orijinal kart),2,Arka yuz; 1x40 disi header'dan kesilir
+"R1,R2",47R 1/4W,"Eksenel direnc, BCLK/WS seri sonlandirma (47-100 ohm olur)",2,Arka yuz

@@ -1,0 +1,8 @@
+Referans,Parca,Adet,Not
+M1-M16,INMP441 modulu (erkek header'li),16,"On yuz, arkadan lehim"
+U1,"ESP32-S3-DevKitC-1 N16R8 (klon, sira araligi 25.40 mm)",1,Arka yuze sokete takilir
+J1,1x22 disi header 2.54 mm,1,"Arka yuz, ayni yuzden lehim"
+J2,1x6 + 1x2 disi header 2.54 mm (J2 pin 4-9 ve 21-22),1,"Arka yuz, ayni yuzden lehim"
+"R1,R2",47 ohm 1/4 W eksenel direnc (bacaklar 12.7 mm aralikla bukulur),2,On yuz
+"K1,K2,K3,K4,K5,K6,K7,K8,K9,K10,K11,K12,K13,K14",Kopru teli: 0.6 mm kalayli bakir tel (direnc bacagi da olur),14,"On yuz, toplam ~16 cm"
+PCB,"FR4 tek yuz bakir plaket 1.6 mm, 150x150 mm'ye kesilir (20x20 cm plaketten)",1,
